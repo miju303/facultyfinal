@@ -1,0 +1,8 @@
+#TYPE Selected.Microsoft.PowerShell.Commands.MatchInfo
+"Line","LineNumber","Path"
+"// Note: Axios withCredentials is set to true for session-based auth","8","C:\Users\mijua\faculty-reminder-system\frontend\src\services\api.js"
+"            Here is what's happening in your department today.","102","C:\Users\mijua\faculty-reminder-system\frontend\src\pages\Dashboard.jsx"
+"                Your profile is only {profile.profileCompletion}% complete. Please update your details to avoid administrative reminders.","165","C:\Users\mijua\faculty-reminder-system\frontend\src\pages\FacultyDashboard.jsx"
+"            setSaveStatus({ type: ""error"", message: ""Name is required."" });","77","C:\Users\mijua\faculty-reminder-system\frontend\src\pages\FacultyProfile.jsx"
+"            // Ensure ID is present for the backend","89","C:\Users\mijua\faculty-reminder-system\frontend\src\pages\FacultyProfile.jsx"
+"      await hodApi.sendReminder(id, ""Your profile completion is low. Please update it as soon as possible."");","46","C:\Users\mijua\faculty-reminder-system\frontend\src\pages\FacultyStatus.jsx"

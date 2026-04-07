@@ -1,0 +1,37 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< com.faculty:system >-------------------------
+[INFO] Building Faculty Profile Update Reminder System 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.6.3:java (default-cli) @ system ---
+====================================================
+  BCrypt Password Hashes ù Copy into MySQL UPDATE   
+====================================================
+
+  Plain:  admin123
+  BCrypt: $2a$10$MS6q65fNglkWMxXZP0do5OwshbJ268b6AWXbWVNwxkUp71qHuPZAO
+
+  Plain:  hod123
+  BCrypt: $2a$10$P/DePBbUm0wK2ATO1zyM0O67qMUVvKULrVtFRjn3dNgp5ItV2hmOS
+
+  Plain:  faculty123
+  BCrypt: $2a$10$63tKoIX3x2dKU.EQyK4HnuGGJ79sVEFC8Olb2J0iznZVr0pxAPAcK
+
+====================================================
+  Sample SQL (replace emails with actual values):   
+====================================================
+
+UPDATE users SET password = '$2a$10$kzQvWUUQTYMjHbCqa3QLKu9t5nZ8z210EPtuJnPM4kFotAJSKbJhK' WHERE role = 'ADMIN';
+UPDATE users SET password = '$2a$10$rNv/LPlXPGdVy7nVTFoypOESTzqhZWYyy9N4qbS7GCAEmyQSZVWqC' WHERE role = 'HOD';
+UPDATE users SET password = '$2a$10$HFs7fyHPUhknSZk3S4XiSuOeLWJNReSTcrCDmibqchf4bTUMF3sxu' WHERE role = 'FACULTY';
+
+Or target specific emails:
+UPDATE users SET password = '$2a$10$kzQvWUUQTYMjHbCqa3QLKu9t5nZ8z210EPtuJnPM4kFotAJSKbJhK' WHERE email = 'admin@example.com';
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.066 s
+[INFO] Finished at: 2026-03-22T15:15:00+05:30
+[INFO] ------------------------------------------------------------------------
